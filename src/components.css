@@ -1,0 +1,184 @@
+/* =========================
+   COMPONENT STYLES
+   ========================= 
+   
+   Reusable UI components that appear across multiple pages.
+   These components use the typography and layout systems.
+   
+   Components included:
+   - Portfolio cards
+   - Image overlays
+   - Navigation links
+   - Form elements
+*/
+
+/* =========================
+   Portfolio Cards
+   ========================= */
+
+/* Card container with 3D overlay effect */
+.portfolio-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 1;
+  overflow: hidden;
+}
+
+/* Card link wrapper */
+.portfolio-card-link {
+  gap: 20px;
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card-link:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   Image Components
+   ========================= */
+
+/* Primary image (back layer) */
+.image-primary {
+  position: absolute;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Overlay image (front layer with 3D effect) */
+.image-overlay {
+  position: absolute;
+  object-fit: cover;
+  object-position: center;
+  z-index: 2;
+}
+
+/* =========================
+   Form Elements
+   ========================= */
+
+/* Button styles */
+.btn {
+  display: inline-block;
+  padding: var(--dl-space-space-halfunit) var(--dl-space-space-unit);
+  border: 1px solid var(--dl-color-gray-black);
+  border-radius: var(--dl-radius-radius-radius4);
+  background-color: var(--dl-color-gray-white);
+  color: var(--dl-color-gray-black);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: var(--dl-color-gray-900);
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--dl-color-primary-500);
+  border-color: var(--dl-color-primary-500);
+  color: var(--dl-color-gray-white);
+}
+
+.btn-primary:hover {
+  background-color: var(--dl-color-primary-300);
+}
+
+/* Input fields */
+.input-field {
+  padding: var(--dl-space-space-halfunit) var(--dl-space-space-unit);
+  border: 1px solid var(--dl-color-gray-black);
+  border-radius: var(--dl-radius-radius-radius4);
+  background-color: var(--dl-color-gray-white);
+  color: var(--dl-color-gray-black);
+  width: 100%;
+  font-size: var(--text-body);
+}
+
+.input-field:focus {
+  outline: 2px solid var(--dl-color-primary-500);
+  outline-offset: 2px;
+}
+
+/* Textarea */
+.textarea {
+  padding: var(--dl-space-space-halfunit);
+  border: 1px solid var(--dl-color-gray-black);
+  border-radius: var(--dl-radius-radius-radius4);
+  background-color: var(--dl-color-gray-white);
+  color: var(--dl-color-gray-black);
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  font-size: var(--text-body);
+}
+
+/* =========================
+   Navigation Components
+   ========================= */
+
+/* Navigation link */
+.nav-link {
+  color: var(--dl-color-gray-white);
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+  opacity: 0.7;
+}
+
+.nav-link.active {
+  font-weight: 700;
+}
+
+/* Hidden navigation items */
+.nav-hidden {
+  display: none;
+}
+
+/* =========================
+   Utility Components
+   ========================= */
+
+/* Visibility utilities */
+.show { display: block !important; }
+.hide { display: none !important; }
+
+/* Loading states */
+.loading {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Disabled states */
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* =========================
+   Responsive Component Adjustments
+   ========================= */
+
+@media(max-width: 450px) {
+  .portfolio-card-link {
+    width: 280px;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
+  
+  .portfolio-card {
+    width: 280px;
+    margin: 0 auto;
+  }
+}

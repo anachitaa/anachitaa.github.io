@@ -1,3 +1,6 @@
+@import url('../typography.css');
+@import url('../layout.css');
+
 .a-campaign-for-a-cinema-container {
     gap: var(--dl-space-space-oneandhalfunits);
     width: 100%;
@@ -653,7 +656,7 @@
     }
   }
   
-  @media(max-width: 991px) {
+  @media(max-width: 1400px) {
     .a-campaign-for-a-cinema-menue {
       gap: var(--dl-space-space-fourunits);
       padding-left: var(--dl-space-space-twounits);

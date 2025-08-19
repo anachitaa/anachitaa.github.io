@@ -43,6 +43,9 @@
   --dl-radius-radius-round: 50%;
 }
 
+/* Import utilities */
+@import url('./utilities.css');
+
 /* Global element styles */
 body, html {
   background-color: var(--dl-color-gray-black);

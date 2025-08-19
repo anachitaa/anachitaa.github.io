@@ -1,0 +1,50 @@
+/* =========================
+   MAIN STYLES INDEX
+   ========================= 
+   
+   This is the main entry point for all styles.
+   Import this file in your HTML or JavaScript.
+   
+   The order of imports matters:
+   1. Base styles (variables, resets)
+   2. Typography system
+   3. Layout system
+   4. Component styles
+   5. Utility classes
+   6. Page-specific styles
+*/
+
+/* 1. Base styles and CSS variables */
+@import url('./style.css');
+
+/* 2. Typography system - all text styles */
+@import url('./typography.css');
+
+/* 3. Layout system - spacing, grids, containers */
+@import url('./layout.css');
+
+/* 4. Component styles - reusable UI components */
+@import url('./components.css');
+
+/* 5. Utility classes - helper classes */
+@import url('./utilities.css');
+
+/* 6. Menu component */
+@import url('./components/menue.css');
+
+/* 7. Page-specific styles */
+@import url('./views/home.css');
+@import url('./views/about.css');
+@import url('./views/not-found.css');
+@import url('./views/a-campaign-for-a-cinema.css');
+@import url('./views/a-catalogue.css');
+@import url('./views/a-font-meant-for-display.css');
+@import url('./views/a-logo-for-a-cafe.css');
+@import url('./views/a-logo-for-an-it-company.css');
+@import url('./views/a-publication.css');
+@import url('./views/a-series-of-hoodies-t-shirts-and-tote-bags.css');
+@import url('./views/animations.css');
+@import url('./views/d.css');
+@import url('./views/riso-prints.css');
+@import url('./views/roots.css');
+@import url('./views/unity.css');

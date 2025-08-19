@@ -121,7 +121,7 @@
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   /* Menu adjustments are handled in menue.css */
   .roots-text16 {
     font-size: 18px;
@@ -458,7 +458,7 @@
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   .roots-text17 {
     font-size: 18px;
     margin-top: 15%;

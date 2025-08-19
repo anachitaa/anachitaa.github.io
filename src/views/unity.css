@@ -428,7 +428,7 @@
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   /* Menu adjustments handled in menue.css */
   .unity-text16 {
     font-size: 22px;

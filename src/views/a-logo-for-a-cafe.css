@@ -256,7 +256,7 @@
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   .a-logo-for-a-cafe-menue {
     gap: var(--dl-space-space-fourunits);
     padding-left: var(--dl-space-space-twounits);

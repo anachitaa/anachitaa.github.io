@@ -102,7 +102,7 @@
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   /* Menu adjustments are handled in menue.css */
   .d-text16 {
     margin-top: 15%;

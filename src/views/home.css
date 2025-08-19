@@ -1,3 +1,6 @@
+@import url('../utilities.css');
+@import url('../components.css');
+
 /* Base container styles */
 .home-container {
   gap: var(--dl-space-space-fiveunits);
@@ -9,7 +12,7 @@
   align-items: center;
   flex-direction: column;
   justify-content: center;
-  background-color: #000000;
+  background-color: var(--dl-color-gray-black);
 }
 
 /* Main content grid */
@@ -38,7 +41,7 @@
   display: none;
 }
 
-/* Common card styles */
+/* Card link styles - extend component class */
 .home-image2, .home-image3, .home-image4, .home-image5, .home-image6, 
 .home-image7, .home-image8, .home-image21, .home-image22, .home-image51, 
 .home-image52, .home-iamge1, .home-iamge11, .home-iamge12, .home-iamge13, 
@@ -349,11 +352,11 @@
   height: 172px;
 }
 
-/* Text styles */
+/* Text styles - extends card-text component */
 .home-text16, .home-text18, .home-text20, .home-text22, .home-text23, .home-text25,
 .home-text26, .home-text28, .home-text30, .home-text32, .home-text33, .home-text35,
 .home-text36, .home-text37, .home-text39, .home-text41, .home-text42, .home-text43 {
-  color: rgb(255, 255, 255);
+  color: var(--dl-color-gray-white);
   width: 231px;
   height: auto;
   font-size: 18px;
@@ -383,7 +386,7 @@
 }
 
 .home-text44 {
-  color: rgb(255, 255, 255);
+  color: var(--dl-color-gray-white);
   width: 231px;
   height: auto;
   font-size: 18px;
@@ -397,7 +400,7 @@
 }
 
 /* Responsive styles */
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   .home-menue {
     gap: var(--dl-space-space-fourunits);
     padding-left: var(--dl-space-space-twounits);
@@ -1024,13 +1027,8 @@
   }
 }
 
-@media(max-width: 991px) {
-  .home-text16, .home-text18, .home-text20, .home-text22, .home-text23, .home-text25,
-  .home-text26, .home-text28, .home-text30, .home-text32, .home-text33, .home-text35,
-  .home-text36, .home-text37, .home-text39, .home-text41, .home-text42, .home-text43,
-  .home-text44 {
-    font-size: 18px;
-  }
+@media(max-width: 1400px) {
+  /* Font sizes now handled by typography system */
 }
 
 @media(max-width: 767px) {

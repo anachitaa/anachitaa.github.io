@@ -1,0 +1,333 @@
+/* =========================
+   TYPOGRAPHY SYSTEM
+   ========================= 
+   
+   This file defines all text styles used across the site.
+   To change font sizes globally, modify the values here.
+   All pages will automatically inherit these changes.
+*/
+
+/* =========================
+   Base Font Family
+   ========================= */
+:root {
+  --font-primary: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-secondary: 'Inter', sans-serif;
+}
+
+/* =========================
+   Font Size Scale
+   ========================= 
+   These are the ONLY font sizes used in the project.
+   To change text size globally, modify these values.
+*/
+:root {
+  /* Desktop font sizes */
+  --text-hero: 252px;      /* 404 page only */
+  --text-display: 40px;    /* Large display text */
+  --text-title-lg: 32px;   /* Main headings */
+  --text-title: 22px;      /* Page titles */
+  --text-subtitle: 20px;   /* Section titles */
+  --text-body: 18px;       /* Default body text */
+  --text-small: 16px;      /* Small text */
+  --text-xs: 14px;         /* Extra small text */
+}
+
+/* =========================
+   Page Titles - ALL pages
+   ========================= 
+   These are the ACTUAL title classes used across all pages.
+   They ALL should have the same font size for consistency.
+*/
+.page-title,
+.about-text,
+.a-campaign-for-a-cinema-text,
+.a-campaign-for-a-cinema-text16,
+.a-catalogue-text,
+.a-catalogue-text16,
+.a-font-meant-for-display-text,
+.a-font-meant-for-display-text16,
+.a-logo-for-a-cafe-text,
+.a-logo-for-a-cafe-text16,
+.a-logo-for-an-it-company-text,
+.a-logo-for-an-it-company-text16,
+.a-publication-text,
+.a-publication-text16,
+.a-series-text,
+.a-series-of-hoodies-t-shirts-and-tote-bags-text,
+.a-series-of-hoodies-t-shirts-and-tote-bags-text16,
+.animations-text,
+.animations-text16,
+.d-text,
+.d-text16,
+.riso-prints-text,
+.riso-prints-text16,
+.roots-text,
+.roots-text16,
+.unity-text,
+.unity-text16 {
+  color: var(--dl-color-gray-white) !important;
+  font-family: var(--font-primary) !important;
+  font-size: var(--text-title) !important;
+  font-style: normal !important; /* Fix for incorrect 'Bold' value */
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  text-decoration: none !important;
+}
+
+/* =========================
+   Body Text - ALL description text
+   ========================= 
+   Used for all paragraph and descriptive text.
+   These are the ACTUAL description classes used.
+*/
+.body-text,
+.about-text01,
+.about-text02,
+.about-text03,
+.about-text04,
+.about-text05,
+.about-text06,
+.about-text07,
+.about-text08,
+.about-text09,
+.about-text10,
+.about-text11,
+.about-text12,
+.about-text13,
+.about-text14,
+.about-text15,
+.about-text16,
+.about-text17,
+.about-text18,
+.about-text19,
+.about-text20,
+.about-text21,
+.about-text22,
+.about-text23,
+.a-campaign-for-a-cinema-text01,
+.a-campaign-for-a-cinema-text17,
+.a-catalogue-text01,
+.a-catalogue-text02,
+.a-catalogue-text17,
+.a-font-meant-for-display-text01,
+.a-font-meant-for-display-text02,
+.a-font-meant-for-display-text17,
+.a-logo-for-a-cafe-text01,
+.a-logo-for-a-cafe-text17,
+.a-logo-for-an-it-company-text01,
+.a-logo-for-an-it-company-text17,
+.a-publication-text01,
+.a-publication-text17,
+.a-series-text01,
+.a-series-of-hoodies-t-shirts-and-tote-bags-text02,
+.a-series-of-hoodies-t-shirts-and-tote-bags-text17,
+.animations-text01,
+.animations-text02,
+.animations-text17,
+.d-text01,
+.d-text17,
+.riso-prints-text01,
+.riso-prints-text17,
+.roots-text01,
+.roots-text02,
+.roots-text17,
+.unity-text01,
+.unity-text02,
+.unity-text17 {
+  color: var(--dl-color-gray-white) !important;
+  font-family: var(--font-primary) !important;
+  font-size: var(--text-body) !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  text-decoration: none !important;
+}
+
+/* =========================
+   Card Labels
+   ========================= 
+   Used for image card text labels
+*/
+.card-label,
+.home-text16,
+.home-text18,
+.home-text20,
+.home-text22,
+.home-text23,
+.home-text25,
+.home-text26,
+.home-text28,
+.home-text30,
+.home-text32,
+.home-text33,
+.home-text35,
+.home-text36,
+.home-text37,
+.home-text39,
+.home-text41,
+.home-text42,
+.home-text43,
+.home-text44 {
+  color: var(--dl-color-gray-white);
+  font-family: var(--font-primary);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: right;
+  text-decoration: none;
+}
+
+/* =========================
+   Special Text
+   ========================= */
+
+/* 404 Error Number */
+.error-number {
+  font-size: var(--text-hero);
+  font-weight: 900;
+  line-height: 1;
+}
+
+/* Display Text */
+.text-display {
+  font-size: var(--text-display);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Subtitle */
+.text-subtitle {
+  font-size: var(--text-subtitle);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Small Text */
+.text-small {
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
+
+/* =========================
+   Responsive Typography
+   ========================= 
+   All text scales down proportionally on smaller screens
+*/
+
+/* Large Desktop (1401px and above) - Default sizes */
+/* Defined in :root above */
+
+/* Tablet (1400px and below) */
+@media(max-width: 1400px) {
+  :root {
+    --text-hero: 180px;
+    --text-display: 32px;
+    --text-title-lg: 28px;
+    --text-title: 20px;
+    --text-subtitle: 18px;
+    --text-body: 16px;
+    --text-small: 14px;
+    --text-xs: 12px;
+  }
+}
+
+/* Small Tablet (767px and below) */
+@media(max-width: 767px) {
+  :root {
+    --text-hero: 150px;
+    --text-display: 28px;
+    --text-title-lg: 24px;
+    --text-title: 18px;
+    --text-subtitle: 18px;
+    --text-body: 16px;
+    --text-small: 14px;
+    --text-xs: 12px;
+  }
+}
+
+/* Mobile (450px and below) */
+@media(max-width: 450px) {
+  :root {
+    --text-hero: 120px;
+    --text-display: 24px;
+    --text-title-lg: 20px;
+    --text-title: 16px;
+    --text-subtitle: 16px;
+    --text-body: 14px;
+    --text-small: 12px;
+    --text-xs: 11px;
+  }
+  
+  /* Card labels need special handling on mobile */
+  .card-label,
+  .home-text16,
+  .home-text18,
+  .home-text20,
+  .home-text22,
+  .home-text23,
+  .home-text25,
+  .home-text26,
+  .home-text28,
+  .home-text30,
+  .home-text32,
+  .home-text33,
+  .home-text35,
+  .home-text36,
+  .home-text37,
+  .home-text39,
+  .home-text41,
+  .home-text42,
+  .home-text43,
+  .home-text44 {
+    font-size: var(--text-body);
+  }
+}
+
+/* =========================
+   Text Utilities
+   ========================= */
+
+/* Font Weight Modifiers */
+.text-light { font-weight: 300; }
+.text-regular { font-weight: 400; }
+.text-medium { font-weight: 500; }
+.text-semibold { font-weight: 600; }
+.text-bold { font-weight: 700; }
+.text-black { font-weight: 900; }
+
+/* Text Alignment */
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-justify { text-align: justify; }
+
+/* Text Transform */
+.text-uppercase { text-transform: uppercase; }
+.text-lowercase { text-transform: lowercase; }
+.text-capitalize { text-transform: capitalize; }
+.text-normal-case { text-transform: none; }
+
+/* Line Height */
+.leading-none { line-height: 1; }
+.leading-tight { line-height: 1.25; }
+.leading-snug { line-height: 1.375; }
+.leading-normal { line-height: 1.5; }
+.leading-relaxed { line-height: 1.625; }
+.leading-loose { line-height: 2; }
+
+/* Text Decoration */
+.no-underline { text-decoration: none; }
+.underline { text-decoration: underline; }
+.line-through { text-decoration: line-through; }
+
+/* Text Colors */
+.text-white { color: var(--dl-color-gray-white); }
+.text-black { color: var(--dl-color-gray-black); }
+.text-gray { color: var(--dl-color-gray-700); }
+.text-gray-dark { color: var(--dl-color-gray-500); }
+.text-gray-light { color: var(--dl-color-gray-900); }
+
+/* Opacity */
+.text-opacity-50 { opacity: 0.5; }
+.text-opacity-75 { opacity: 0.75; }
+.text-opacity-100 { opacity: 1; }

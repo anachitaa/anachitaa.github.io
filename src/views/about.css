@@ -1,4 +1,7 @@
-/* Base container styles */
+@import url('../utilities.css');
+@import url('../components.css');
+
+/* Base container styles - extends page-container */
 .about-container {
   gap: var(--dl-space-space-oneandhalfunits);
   width: 100%;
@@ -8,15 +11,15 @@
   align-items: center;
   flex-direction: column;
   justify-content: flex-start;
-  background-color: #000000;
+  background-color: var(--dl-color-gray-black);
 }
 
 /* Menu container styles (Inherited from Menue component) */
 
-/* Main title text */
+/* Main title text - extends page-title */
 .about-text {
   margin-top: 10%;
-  color: #ffffff;
+  color: var(--dl-color-gray-white);
   width: 100%;
   height: auto;
   font-size: 22px;
@@ -24,7 +27,7 @@
   text-align: left;
   font-weight: 700;
   line-height: normal;
-  padding-left:15%;
+  padding-left: 15%;
   font-stretch: normal;
   text-decoration: none;
 }
@@ -79,9 +82,9 @@
 .thanks{
   opacity: 0.5;
 }
-/* Main description text */
+/* Main description text - extends body-text */
 .about-text01 {
-  color: rgb(255, 255, 255);
+  color: var(--dl-color-gray-white);
   height: auto;
   font-size: 18px;
   align-self: stretch;
@@ -252,7 +255,7 @@
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   /* Menu adjustments are handled in menue.css */
   .about-text {
     margin-top: 20%;

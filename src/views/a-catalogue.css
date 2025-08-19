@@ -157,7 +157,7 @@
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   /* Menu adjustments handled in menue.css */
   .a-catalogue-text16 {
     margin-top: 15%;

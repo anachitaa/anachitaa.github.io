@@ -1,4 +1,8 @@
-/* Base container styles */
+@import url('../typography.css');
+@import url('../layout.css');
+@import url('../components.css');
+
+/* Base container styles - uses page-container pattern */
 .a-logo-for-an-it-company-container {
   gap: var(--dl-space-space-oneandhalfunits);
   width: 100%;
@@ -8,7 +12,7 @@
   align-items: center;
   flex-direction: column;
   justify-content: flex-start;
-  background-color: #000000;
+  background-color: var(--dl-color-gray-black);
 }
 
 /* Menu container styles (Inherited from Menue component) */
@@ -23,17 +27,17 @@
   justify-content: space-between;
 }
 
-/* Main title text */
+/* Main title text - uses typography system */
 .a-logo-for-an-it-company-text16 {
   margin-top: 15%;
-  color: rgb(255, 255, 255);
+  color: var(--dl-color-gray-white);
   width: 100%;
   height: auto;
-  font-size: 20px;
+  font-size: var(--text-subtitle);
   text-align: left;
   font-weight: 700;
   line-height: normal;
-  padding-left:15%;
+  padding-left: 15%;
   font-stretch: normal;
   text-decoration: none;
 }
@@ -68,14 +72,14 @@
   flex-shrink: 0;
 }
 
-/* Description text */
+/* Description text - uses typography system */
 .a-logo-for-an-it-company-text17 {
-  color: rgb(255, 255, 255);
-  width: 100%; /* Let text take full width */
+  color: var(--dl-color-gray-white);
+  width: 100%;
   height: auto;
   flex-grow: 1;
-  font-size: 18px;
-  font-style: Bold;
+  font-size: var(--text-body);
+  font-style: normal;
   text-align: left;
   font-weight: 400;
   line-height: normal;
@@ -86,69 +90,61 @@
 /* Responsive Styles */
 @media(max-width: 1900px) {
   .a-logo-for-an-it-company-text16 {
-    font-size: 40px;
+    font-size: var(--text-display);
     padding: 0 10%;
   }
   .a-logo-for-an-it-company-tshirts {
     width: 80%;
   }
   .a-logo-for-an-it-company-text17 {
-    font-size: 28px;
+    font-size: var(--text-title-lg);
   }
 }
 
 @media(max-width: 1400px) {
   .a-logo-for-an-it-company-text16 {
     margin-top: 15%;
-    font-size: 30px;
+    font-size: var(--text-title-lg);
   }
   .a-logo-for-an-it-company-text17 {
-    font-size: 25px;
+    font-size: var(--text-title);
   }
 }
 
-@media(max-width: 991px) {
+@media(max-width: 1400px) {
   /* Menu adjustments handled in menue.css */
   .a-logo-for-an-it-company-text16 {
     margin-top: 20%;
-    font-size: 30px;
+    /* Font size handled by typography system */
   }
   .a-logo-for-an-it-company-tshirts {
     width: 80%;
     gap: var(--dl-space-space-threeunits);
   }
-  .a-logo-for-an-it-company-text17 {
-    font-size: 23px;
-  }
+  /* Text17 font size handled by typography system */
 }
 
 @media(max-width: 767px) {
   /* Menu adjustments handled in menue.css */
-  .a-logo-for-an-it-company-text16 {
-    font-size: 20px;
-  }
+  /* Text16 font size handled by typography system */
   .a-logo-for-an-it-company-tshirts {
     width: 80%;
     gap: var(--dl-space-space-twounits);
   }
-  .a-logo-for-an-it-company-text17 {
-    font-size: 18px;
-  }
+  /* Text17 font size handled by typography system */
 }
 
 @media(max-width: 450px) {
   /* Menu adjustments handled in menue.css */
   .a-logo-for-an-it-company-text16 {
-    font-size: 18px;
     position: relative;
     right: 4%;
     margin-top: 20%;
+    /* Font size handled by typography system */
   }
   .a-logo-for-an-it-company-tshirts {
     width: 88%;
     gap: var(--dl-space-space-twounits);
   }
-  .a-logo-for-an-it-company-text17 {
-    font-size: 16px;
-  }
+  /* Text17 font size handled by typography system */
 }
